@@ -6,7 +6,7 @@
 
 | Отчёт | Описание |
 |-------|----------|
-| [DarkTrustRecon.md]([report.md](https://github.com/kostya300/reports/blob/main/DarkTrustRecon.md)) | Тестирование на проникновение хоста 10.129.246.5 (DarkTrust) |
+| [report.md](https://github.com/kostya300/reports/blob/main/DarkTrustRecon.md) | Тестирование на проникновение хоста 10.129.246.5 (DarkTrust) |
 
 ## Как пользоваться
 
