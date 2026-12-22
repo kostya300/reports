@@ -4,10 +4,10 @@
 
 ## Содержание
 
-| Отчёт | Описание |
+|Решение| Описание |
 |-------|----------|
-| [DarkTrustRecon.md](https://github.com/kostya300/reports/blob/main/DarkTrustRecon.md) | Решение 10.129.246.5 (DarkTrust) |
-| [first_job.md](https://github.com/kostya300/reports/blob/main/first_job_2.md) | Решение 10.129.246.5 (DarkTrust) |
+| [DarkTrustRecon.md](https://github.com/kostya300/reports/blob/main/DarkTrustRecon.md) | Решение (DarkTrust) |
+| [first_job.md](https://github.com/kostya300/reports/blob/main/first_job_2.md) | Решение (Первая работа) |
 
 ## Как пользоваться
 
